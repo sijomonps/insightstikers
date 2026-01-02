@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrintBlow - Custom Photo Prints & Gifts</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="Assests/logo.png" alt="PrintBlow Logo">
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#customisations">Customisations</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products...">
+                    <button><i class="fa-solid fa-search"></i></button>
+                </div>
+                <button class="icon-btn"><i class="fa-regular fa-heart"></i></button>
+                <button class="icon-btn cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">New Collection</span>
+                <h1>Print Your Memories <br> <span class="gradient-text">In Style</span></h1>
+                <p>Premium custom photo prints, polaroids, and gifts made just for you.</p>
+                <div class="hero-buttons">
+                    <a href="#shop" class="btn btn-primary">Shop Now</a>
+                    <a href="#how-it-works" class="btn btn-outline">How it Works</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Using a placeholder for now, would replace with specific visual -->
+                <div class="hero-card glass">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <h3>Custom Designs</h3>
+                    <p>Create unique products with our easy tools.</p>
+                </div>
+                <div class="floating-img img-1"></div>
+                <div class="floating-img img-2"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="customisations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Shop by Category</h2>
+                <a href="#shop" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-regular fa-image"></i></div>
+                    <h3>Photo Prints</h3>
+                    <p>High quality glossy prints</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-rug"></i></div>
+                    <h3>Polaroids</h3>
+                    <p>Retro style snaps</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3>Phone Cases</h3>
+                    <p>Custom printed covers</p>
+                </div>
+                <div class="category-card">
+                    <div class="cat-icon"><i class="fa-solid fa-shirt"></i></div>
+                    <h3>Apparel</h3>
+                    <p>T-shirts & Hoodies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="shop">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Trending Now</h2>
+                <p>Our most popular custom products loved by you.</p>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be inserted by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Area -->
+    <section class="features">
+        <div class="container features-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <h4>Fast Delivery</h4>
+                    <p>Across all major cities</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-medal"></i>
+                <div>
+                    <h4>Premium Quality</h4>
+                    <p>Quality materials assured</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <h4>24/7 Support</h4>
+                    <p>We are here to help</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <img src="Assests/logo.png" alt="PrintBlow" class="footer-logo">
+                    <p>Bringing your memories to life with premium custom printing solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Photo Prints</a></li>
+                        <li><a href="#">Polaroids</a></li>
+                        <li><a href="#">Frames</a></li>
+                        <li><a href="#">Stickers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PrintBlow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
